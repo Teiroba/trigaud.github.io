@@ -44,7 +44,7 @@ During my studies, I had the pleasure of working with the following people:
 ``` json {.papers}
 {
   "title": "Design and analysis of Euclidean Capacitated Vehicle Routing",
-  "authors": "Claire Mathieu, Hang Zhou",
+  "authors": "Claire Mathieu, Simon Mauras",
   "venue": "IRIF",
   "year": "2026"
 },
