@@ -43,7 +43,7 @@ I studied Computer Science at the [École Normale Supérieure](https://ens.psl.e
 During my studies, I had the pleasure of working with the following people:
 ``` json {.papers}
 {
-  "title": "Design and analysis of Euclidean Capacitated Vehicle Routing",
+  "title": "Tour Partitioning for Vehicle Routing on Trees",
   "authors": "Claire Mathieu, Simon Mauras",
   "venue": "IRIF",
   "year": "2026"
